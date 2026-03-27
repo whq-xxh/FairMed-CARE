@@ -4,4 +4,4 @@ This repository is currently being organized for public release. We are cleaning
 
 ## Project Overview
 
-This project studies fair and efficient deployment of medical AI under real-world domain shift. In our work, we propose a fairness-aware human-in-the-loop framework, CARE, to support brain tumor diagnosis with limited annotation budgets while reducing performance disparities across demographic subgroups.
+This project studies fair and efficient deployment of medical AI in the real world. In our work, we propose a fairness-aware human-in-the-loop framework, CARE, to support brain tumor diagnosis with limited annotation budgets while reducing performance disparities across demographic subgroups.
